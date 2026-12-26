@@ -10,6 +10,7 @@ date: "2024-05-20"
 publication_types: ["article-journal"]
 publication: "*Journal of Medical Internet Research*, 26, e53968"
 doi: "10.2196/53968"
-featured: false
+featured: true
+weight: 30
 reading_time: false
 ---

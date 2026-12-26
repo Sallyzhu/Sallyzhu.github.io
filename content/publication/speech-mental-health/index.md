@@ -11,5 +11,6 @@ publication_types: ["article-journal"]
 publication: "*Journal of Psychopathology and Clinical Science*, advance online publication"
 doi: "10.1037/abn0001158"
 featured: true
+weight: 50
 reading_time: false
 ---

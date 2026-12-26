@@ -1,6 +1,6 @@
 ---
 title: "Automatic Prompt Optimization for Visual Creativity Assessment With Multimodal Large Language Models"
-event: "19th Annual Penn State Postdoc Research Symposium"
+event: "19th Annual Penn State Postdoc Research Symposium, December 4, 2026"
 event_url: https://postdoc.psu.edu
 location: "HUB-Heritage Hall, The Pennsylvania State University"
 summary: "Short talk at the 19th Annual Penn State Postdoc Research Symposium, introducing DynamicPair, an automatic prompt optimization method that brings AI scoring of drawings closer to human creativity ratings."

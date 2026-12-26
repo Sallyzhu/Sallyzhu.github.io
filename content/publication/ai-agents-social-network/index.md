@@ -9,6 +9,6 @@ date: "2026-03-09"
 publication_types: ["article"]
 publication: "arXiv preprint arXiv:2603.07880"
 doi: "10.48550/arXiv.2603.07880"
-featured: true
+featured: false
 reading_time: false
 ---

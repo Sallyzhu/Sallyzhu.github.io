@@ -15,14 +15,23 @@ sections:
     design:
       css_class: dark
       background:
-        color: "#17243a"
+        color: black
+        image:
+          filename: stacked-peaks.svg
+          filters:
+            brightness: 1.0
+          size: cover
+          position: center
+          parallax: false
   - block: markdown
     content:
       title: "Research"
       text: |
-        My research sits at the intersection of **computational psychology, artificial intelligence, and human-AI interaction**. I use natural language processing and large language models to study psychological characteristics and behavior, develop computational approaches to assessment, and investigate how AI can support human creativity.
+        **Assessing creativity with LLMs.** Human ratings of creative work are slow and expensive. I develop and test ways for language models to score ideas, narratives, and drawings in closer agreement with people.
 
-        My current work at Penn State focuses on personalized LLMs, AI creativity, and LLM-based creativity assessment. My broader research portfolio includes personality inference from interviews, mental health and substance-use discourse, personalized AI, and digital human modeling.
+        **Human–AI collaboration.** I study how people and AI generate and refine ideas together, and how personalized AI can support human thinking rather than replace it.
+
+        **Emotion and mental health.** My earlier work used language models to study emotion, personality, substance use, and mental health in interviews and online communities. I now bring that perspective to how people feel and respond when they work with AI.
     design:
       columns: "1"
   - block: collection
@@ -34,6 +43,8 @@ sections:
           - publication
         featured_only: true
       count: 0
+      sort_by: Weight
+      sort_ascending: true
       archive:
         enable: true
         text: See all publications
@@ -58,4 +69,36 @@ sections:
         - **AI for Mental Health Boot Camp**, Duke University. Competitively selected (37 of 100+ applicants). *May 2025*
     design:
       columns: "1"
+  - block: markdown
+    id: mentoring
+    content:
+      title: "Mentoring & Teaching"
+      text: |
+        Mentoring is one of the parts of academic life I care about most. I have taught data science, data mining, big data, and capstone courses, and I mentor **high school students** through complete research projects, from a first question to a conference presentation.
+
+        Most recently, a student I mentor presented our work on gaming communities and player sentiment at the **IEEE BigData 2026 High School Symposium**. [Read the story](/post/bigdata-high-school-symposium/) or see [my teaching and mentoring approach](/teaching/).
+    design:
+      columns: "1"
+  - block: markdown
+    id: icorps
+    content:
+      title: "From Research to Practice"
+      text: |
+        <img src="/uploads/nsf-icorps-national-team.png" alt="NSF I-Corps National Team badge" width="180" style="display:block;margin:0 auto 1.5rem">
+
+        I am an **Entrepreneurial Lead in the NSF I-Corps National Teams Program** (Fall 2026, Cohort #2), following the Fall 2025 Ohio I-Corps cohort. Our team is exploring how AI-driven simulated clients can make counselor training more affordable and adaptive.
+    design:
+      columns: "1"
+  - block: collection
+    id: news
+    content:
+      title: News & Notes
+      count: 5
+      filters:
+        folders:
+          - post
+    design:
+      view: date-title-summary
+      spacing:
+        padding: [0, 0, 0, 0]
 ---

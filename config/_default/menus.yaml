@@ -8,6 +8,9 @@ main:
   - name: Talks
     url: /#talks
     weight: 30
+  - name: News
+    url: /#news
+    weight: 35
   - name: Experience
     url: experience/
     weight: 40

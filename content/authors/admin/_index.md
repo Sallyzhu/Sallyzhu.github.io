@@ -25,12 +25,11 @@ profiles:
     url: https://scholar.google.com/citations?user=ahYftK8AAAAJ&hl=en
     label: Google Scholar
 interests:
+  - LLM-Based Creativity Assessment
+  - Human–AI Collaboration and Co-Creativity
+  - Emotion in Human–AI Interaction
   - Personalized LLMs
-  - Computational Psychology
-  - Human-AI Interaction
-  - Creativity Assessment
-  - Large Language Models
-  - Mental Health and Digital Behavior
+  - AI for Mental Health
 education:
   - area: Ph.D. in Computer Science
     institution: Kent State University
@@ -126,6 +125,10 @@ awards:
 ---
 ## About
 
-I am a Postdoctoral Scholar in the Department of Psychology at The Pennsylvania State University, where I work with **Prof. Roger Beaty** in the Cognitive Neuroscience of Creativity Lab. My research brings together computational methods, large language models (LLMs), and psychological science to understand human cognition and behavior and to develop rigorous approaches to human-AI interaction.
+I am a Postdoctoral Scholar in Psychology at Penn State, working with **Prof. Roger Beaty** in the Cognitive Neuroscience of Creativity Lab. I study **how AI can recognize human creativity, and how people and AI can create better together**.
 
-My work has examined how language and digital traces can reveal psychological processes, including personality, mental health, substance use, and online behavior. My current interests include creativity assessment, narrative creativity, and the ways AI systems can support—not replace—human thinking and creative work.
+My work brings together creativity science, psychology, and large language models. One line of research asks whether LLMs can judge the originality of ideas, stories, and drawings the way people do, and how to make those judgments more accurate and trustworthy. Another looks at human–AI collaboration: when AI expands a person's thinking, when it narrows it, and what role emotion plays along the way.
+
+These questions grew out of my earlier research on mental health, where I used language models to study emotion, personality, and well-being in interviews and online communities. That work still guides me: good AI should understand the person, not just the text.
+
+I enjoy working with researchers, educators, and students who care about creativity, emotion, and human–AI collaboration. If that sounds like you, please get in touch.

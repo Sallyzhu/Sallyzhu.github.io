@@ -9,18 +9,32 @@ sections:
     content:
       title: Teaching & Mentoring
       text: |
-        **Part-Time Faculty, Department of Computer Science, Kent State University** (2021–2024)
+        Students succeed when they see how abstract ideas connect to things they care about, and when they know their instructor is invested in their growth. I teach through clear explanations, hands-on projects with real data, and individual mentoring.
 
-        - Taught undergraduate and graduate courses in **Data Science**, **Data Mining**, **Big Data**, and **Capstone Projects** for both CS and non-CS students.
-        - Guided students through independent projects with real-world datasets, leading to final reports and presentations.
+        **In the classroom**
 
-        **Mentoring**
+        - **Kent State University** (2021–2024): undergraduate and graduate courses in Data Science, Data Mining, Big Data, and Capstone Projects, for CS and non-CS students.
+        - **Hubei University of Economics, China** (2000–2016): taught, served as department chair, and led project-based curriculum reform. First Prize in the Youth Teaching Competition, 2013.
 
-        - Supervised two high school students, resulting in paper submissions to journals and conferences.
+        Students choose problems that matter to them, from COVID-19 case trends at universities to online communities on Reddit, and carry them through to a finished report.
 
-        **Assistant Professor (Lecturer/First-Class Lecturer), Hubei University of Economics, China** (2000–2016)
+        **Mentoring young researchers**
 
-        - First Prize in the Youth Teaching Competition, 2013.
+        I guide high school students through real research: asking a question, building a dataset, and being honest about limitations. Their projects have led to journal papers and international conference presentations.
+
+        **Supporting the whole student**
+
+        I am a Certified Peer Recovery Supporter in Ohio. That training in empathy, active listening, and ethical communication helps me support students through academic pressure, setbacks, and transitions.
     design:
       columns: '1'
+  - block: collection
+    content:
+      title: Mentoring Highlights
+      filters:
+        folders:
+          - post
+        tag: Mentoring
+    design:
+      view: article-grid
+      columns: 1
 ---
