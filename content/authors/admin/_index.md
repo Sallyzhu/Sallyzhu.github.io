@@ -26,6 +26,9 @@ profiles:
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=ahYftK8AAAAJ&hl=en
     label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-4779-3696
+    label: ORCID
 interests:
   - LLM-Based Creativity Assessment
   - Human–AI Collaboration and Co-Creativity

@@ -18,3 +18,5 @@ This line of research uses large-scale social media data and language models to 
 - public perceptions of antidepressants
 - COVID-19 and mental health discourse
 - suicide-related themes in online communities.
+
+Cover figure: correlations between emotions and depression symptoms on Reddit, from [Zhu et al. (2024), *Journal of Medical Internet Research*](https://doi.org/10.2196/53968).

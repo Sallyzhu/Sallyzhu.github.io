@@ -17,3 +17,5 @@ This research examines how large language models can assess human creativity and
 - automatic prompt optimization for scoring drawings ([DynamicPair talk](/event/penn-state-postdoctoral-research-symposium/))
 - narrative creativity benchmarking
 - evaluation of model judgments against human assessment.
+
+Cover figure: from my [symposium talk](/event/penn-state-postdoctoral-research-symposium/). The drawings come from the dataset of [Patterson et al., *AuDrA*](https://doi.org/10.31234/osf.io/t63dm).

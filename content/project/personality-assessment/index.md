@@ -17,3 +17,5 @@ This line of work investigates whether large language models can infer personali
 - benchmarking LLM personality inference
 - Big Five prediction
 - evidence-grounded psychological profiling.
+
+Cover figure: results from Tables 3 and 6 of [Zhu et al. (2026), *Journal of Medical Internet Research*](https://doi.org/10.2196/87129), also [on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC13674523/). Openness remained hard to predict with either approach.

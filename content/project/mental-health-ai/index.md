@@ -17,3 +17,5 @@ This research applies computational linguistics and machine learning to understa
 - speech-based mental health assessment
 - suicide-risk detection and contributing factors in online communities
 - computational analysis of psychological language.
+
+Cover figure: emotional profiles of five dimensions of AI chatbot use, from [Understanding Risk and Dependency in AI Chatbot Use from User Discourse](https://arxiv.org/abs/2602.09339).
