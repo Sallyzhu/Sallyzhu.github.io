@@ -3,8 +3,8 @@ title: "Automatic Prompt Optimization for Visual Creativity Assessment With Mult
 event: "19th Annual Penn State Postdoc Research Symposium, December 4, 2026"
 event_url: https://postdoc.psu.edu
 location: "HUB-Heritage Hall, The Pennsylvania State University"
-summary: "Short talk at the 19th Annual Penn State Postdoc Research Symposium, introducing DynamicPair, an automatic prompt optimization method that brings AI scoring of drawings closer to human creativity ratings."
-abstract: "Reliable automated assessment of visual creativity remains challenging because model ratings may diverge from human judgments. This talk introduced DynamicPair, a new automatic prompt optimization method, and compared it with GEPA, OPRO, MIPRO, PReMISE, and a fixed baseline on drawings sampled from the AuDrA dataset. In this exploratory evaluation, DynamicPair produced the lowest scoring error, about 20% below the baseline, and the highest correlation with human ratings. Further evaluation on previously unseen images is needed to establish generalization."
+summary: "Short talk at the 19th Annual Penn State Postdoc Research Symposium, introducing DynamicPair, an automatic prompt optimization method I developed to bring AI scoring of drawings closer to human creativity ratings."
+abstract: "Reliable automated assessment of visual creativity remains challenging because model ratings may diverge from human judgments. This talk introduced DynamicPair, a new automatic prompt optimization method I developed, and compared it with GEPA, OPRO, MIPRO, PReMISE, and a fixed baseline on drawings sampled from the AuDrA dataset. In this exploratory evaluation, DynamicPair produced the lowest scoring error, about 20% below the baseline, and the highest correlation with human ratings. Further evaluation on previously unseen images is needed to establish generalization."
 date: "2026-12-04"
 all_day: true
 authors:

@@ -14,7 +14,7 @@ This research examines how large language models can assess human creativity and
 **Research directions**
 
 - LLM creativity assessment
-- automatic prompt optimization for scoring drawings ([DynamicPair talk](/event/penn-state-postdoctoral-research-symposium/))
+- DynamicPair, my automatic prompt optimization method for scoring drawings ([symposium talk](/event/penn-state-postdoctoral-research-symposium/))
 - narrative creativity benchmarking
 - evaluation of model judgments against human assessment.
 
