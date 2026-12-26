@@ -14,6 +14,8 @@ I came to creativity research from computer science. In 2027 I want to connect t
 ## Questions I am asking
 
 - **Assessment.** When does an LLM judge creativity the way people do, and does that hold for new prompts, tasks, and languages?
+- **LLM creativity.** Is creativity a general ability in language models, or does it depend on the task?
+- **Prompt optimization.** Can better instructions alone bring LLM ratings closer to human judgment across creativity tasks?
 - **Human–AI collaboration.** How do ideas develop over a conversation with AI? When does it widen exploration, and when does it pull everyone toward the same ideas?
 - **Personalized AI.** Can AI adapt its support to the individual while leaving them in charge of the creative work?
 - **Emotion.** How do feelings such as confidence, frustration, and curiosity shape creative work with AI?
@@ -28,13 +30,14 @@ I came to creativity research from computer science. In 2027 I want to connect t
 
 | | Methods | Creativity science | Goal |
 |---|---|---|---|
-| **Winter** | Regression, ANOVA, reliability | Divergent thinking and its measures | Reanalyze an open creativity dataset |
-| **Spring** | Mixed-effects models, power analysis | Cognitive and brain-network accounts | Analyze human–AI interaction data |
-| **Summer** | Mediation, factor analysis | Narrative creativity | Design a human–AI creativity experiment |
-| **Fall** | Longitudinal and Bayesian models | Human–AI co-creativity | Write the next research proposal |
+| **January** | Regression, ANOVA, reliability | How creativity is assessed, from semantic distance to LLM scoring | Compare the main scoring approaches |
+| **February–March** | Mixed-effects models, power analysis, factor analysis | Creative cognition and the creative abilities of LLMs | Test how well prompt optimization carries over to new creativity tasks |
+| **April** | Mediation, longitudinal and Bayesian models | Human–AI co-creativity | Draft a paper on LLM-based creativity assessment |
+| **Summer–Fall** | Applying these methods in my own studies | Human–AI co-creativity and personalized AI | Run a human–AI creativity study and write the next proposal |
 
 ## On my reading list
 
+- Patterson et al. (2025), [CAP: The Creativity Assessment Platform](https://doi.org/10.31234/osf.io/zeyh3_v2)
 - Beaty et al. (2016), [Creative Cognition and Brain Network Dynamics](https://doi.org/10.1016/j.tics.2015.10.004)
 - Beaty & Johnson (2021), [Automating Creativity Assessment with SemDis](https://doi.org/10.3758/s13428-020-01453-w)
 - Johnson et al. (2022), [Divergent Semantic Integration](https://doi.org/10.3758/s13428-022-01986-2)
