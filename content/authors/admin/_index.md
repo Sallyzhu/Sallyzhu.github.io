@@ -11,6 +11,8 @@ role: Postdoctoral Scholar
 organizations:
   - name: Department of Psychology, The Pennsylvania State University
     url: https://psych.la.psu.edu/
+  - name: Cognitive Neuroscience of Creativity Lab
+    url: https://beatylab.la.psu.edu/
 profiles:
   - icon: at-symbol
     url: 'mailto:jbz5714@psu.edu'
@@ -54,7 +56,7 @@ work:
     company_url: https://psych.la.psu.edu/
     date_start: 2026-09-01
     date_end: ''
-    summary: 'Member of the Cognitive Neuroscience of Creativity Lab, led by Prof. Roger Beaty. Research on creativity, computational assessment, and human-AI interaction.'
+    summary: 'Member of the [Cognitive Neuroscience of Creativity Lab](https://beatylab.la.psu.edu/), led by Prof. Roger Beaty. Research on creativity, computational assessment, and human-AI interaction.'
   - position: Graduate Research Assistant
     company_name: Department of Computer Science, Kent State University
     date_start: 2021-01-01
@@ -125,7 +127,7 @@ awards:
 ---
 ## About
 
-I am a Postdoctoral Scholar in Psychology at Penn State, working with **Prof. Roger Beaty** in the Cognitive Neuroscience of Creativity Lab. I study **how AI can recognize human creativity, and how people and AI can create better together**.
+I am a Postdoctoral Scholar in Psychology at Penn State, working with **Prof. Roger Beaty** in the [Cognitive Neuroscience of Creativity Lab](https://beatylab.la.psu.edu/). I study **how AI can recognize human creativity, and how people and AI can create better together**.
 
 My work brings together creativity science, psychology, and large language models. One line of research asks whether LLMs can judge the originality of ideas, stories, and drawings the way people do, and how to make those judgments more accurate and trustworthy. Another looks at human–AI collaboration: when AI expands a person's thinking, when it narrows it, and what role emotion plays along the way. A third develops personalized AI that adapts to who a person is, what they have experienced, and what they need in the moment.
 

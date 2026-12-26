@@ -18,7 +18,7 @@ image:
   alt_text: "Jianfeng (Sally) Zhu presenting on stage beside a slide titled Creativity and how we measure it"
 ---
 
-I gave this short talk in Postdoc Short Talks Session 1 as a member of the Cognitive Neuroscience of Creativity Lab, led by Prof. Roger Beaty. It covered how psychologists define and measure creativity, why scoring drawings by hand is slow and expensive, and how improving a model's written instructions, without retraining it, can bring its scores closer to those of human raters.
+I gave this short talk in Postdoc Short Talks Session 1 as a member of the [Cognitive Neuroscience of Creativity Lab](https://beatylab.la.psu.edu/), led by Prof. Roger Beaty. It covered how psychologists define and measure creativity, why scoring drawings by hand is slow and expensive, and how improving a model's written instructions, without retraining it, can bring its scores closer to those of human raters.
 
 ![Jianfeng (Sally) Zhu speaking at the podium](podium.jpg "Presenting at the symposium")
 
