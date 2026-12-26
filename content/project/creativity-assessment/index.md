@@ -1,0 +1,19 @@
+---
+title: "Creativity and Human-AI Assessment"
+date: "2026-12-26"
+summary: "This research examines how large language models can assess human creativity and how prompt design and optimization affect the quality of model-generated judgments. Work includes LLM-based creativity assessment and the development of PACT, an IRB-approved narrative creativity benchmark."
+tags:
+  - Creativity Science
+  - LLMs
+  - Assessment
+---
+**Current research**
+
+This research examines how large language models can assess human creativity and how prompt design and optimization affect the quality of model-generated judgments. Work includes LLM-based creativity assessment and the development of PACT, an IRB-approved narrative creativity benchmark.
+
+**Research directions**
+
+- LLM creativity assessment
+- automatic prompt optimization for scoring drawings ([DynamicPair talk](/event/penn-state-postdoctoral-research-symposium/))
+- narrative creativity benchmarking
+- evaluation of model judgments against human assessment.

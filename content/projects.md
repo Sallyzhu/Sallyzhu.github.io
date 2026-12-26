@@ -1,23 +1,25 @@
 ---
-title: 'Projects'
-date: 2024-05-19
+title: 'Research Projects'
+date: 2026-12-26
 type: landing
-
 design:
-  # Section spacing
-  spacing: '5rem'
-
-# Page sections
+  spacing: '4rem'
 sections:
+  - block: markdown
+    content:
+      title: "Research Portfolio"
+      text: |
+        My research combines computational methods and psychological theory to study human cognition, behavior, and interaction with AI. The projects below represent connected strands of work spanning creativity assessment, personality, mental health, public health, and personalized AI.
+    design:
+      columns: '1'
   - block: collection
     content:
-      title: Selected Projects
-      text: I enjoy making things. Here are a selection of projects that I have worked on over the years.
+      title: "Selected Projects"
       filters:
         folders:
           - project
     design:
       view: article-grid
       fill_image: false
-      columns: 3
+      columns: 2
 ---

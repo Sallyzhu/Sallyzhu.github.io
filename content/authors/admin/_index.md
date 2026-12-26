@@ -1,186 +1,131 @@
 ---
-# Display name
-title: JianFeng Zhu
-
-# Name pronunciation (optional)
-name_pronunciation: [ChienFeng Zhu]
-
-# Full name (for SEO)
+title: Jianfeng (Sally) Zhu
 first_name: Jianfeng
 last_name: Zhu
-
-# Status emoji
+name_pronunciation: [ChienFeng Zhu]
 status:
   icon: ☕️
-
-# Is this the primary user of the site?
 superuser: true
-
-# Highlight the author in author lists? (true/false)
 highlight_name: true
-
-# Role/position/tagline
-role: Ph.D. Candidate
-
-# Organizations/Affiliations to display in Biography blox
+role: Postdoctoral Scholar
 organizations:
-  - name: Kent State University
-    url: https://www.kent.edu
-
-# Social network links
-# Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
+  - name: Department of Psychology, The Pennsylvania State University
+    url: https://psych.la.psu.edu/
 profiles:
   - icon: at-symbol
-    url: 'mailto:jzhu10@kent.edu'
-    label: E-mail Me
-  - icon: brands/x
-    url: https://twitter.com/GetResearchDev
-  - icon: brands/instagram
-    url: https://www.instagram.com/
+    url: 'mailto:jbz5714@psu.edu'
+    label: Email
   - icon: brands/github
     url: https://github.com/sallyzhu
+    label: GitHub
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/jianfengzhu3/
+    label: LinkedIn
   - icon: academicons/google-scholar
     url: https://scholar.google.com/citations?user=ahYftK8AAAAJ&hl=en
-  - icon: academicons/orcid
-    url: https://orcid.org/
-
+    label: Google Scholar
 interests:
-  - Artificial Intelligence
-  - Computational Linguistics
-  - Information Retrieval
-
+  - Personalized LLMs
+  - Computational Psychology
+  - Human-AI Interaction
+  - Creativity Assessment
+  - Large Language Models
+  - Mental Health and Digital Behavior
 education:
-  - area: PhD Computer Science
-    institution: Stanford University
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      Thesis on _Why LLMs are awesome_. Supervised by [Prof Joe Smith](https://example.com). Presented papers at 5 IEEE conferences with the contributions being published in 2 Springer journals.
-    button:
-      text: 'Read Thesis'
-      url: 'https://example.com'
-  - area: MEng Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      GPA: 3.8/4.0
-
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - area: BSc Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      GPA: 3.4/4.0
-      
-      Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - area: Ph.D. in Computer Science
+    institution: Kent State University
+    date_start: 2020-01-01
+    date_end: 2026-08-31
+    summary: 'Dissertation: Large Language Models for Computational Psychology Research: From Online Discourse to Structured Human Narratives. Advisor: Prof. Ruoming Jin.'
+  - area: M.A. in Digital Sciences
+    institution: Kent State University
+    date_start: 2017-01-01
+    date_end: 2019-12-31
+  - area: Ph.D. & M.A. in Information Science
+    institution: Wuhan University
+    date_start: 2009-09-01
+    date_end: 2014-06-30
+  - area: B.A. in Computer Science
+    institution: Wuhan University
+    date_start: 1996-08-01
+    date_end: 2000-06-30
 work:
-  - position: Director of Cloud Infrastructure
-    company_name: GenCoin
-    company_url: ''
-    company_logo: ''
+  - position: Postdoctoral Scholar
+    company_name: Department of Psychology, The Pennsylvania State University
+    company_url: https://psych.la.psu.edu/
+    date_start: 2026-09-01
+    date_end: ''
+    summary: 'Member of the Cognitive Neuroscience of Creativity Lab, led by Prof. Roger Beaty. Research on creativity, computational assessment, and human-AI interaction.'
+  - position: Graduate Research Assistant
+    company_name: Department of Computer Science, Kent State University
+    date_start: 2021-01-01
+    date_end: 2023-12-31
+    summary: 'Applied LLMs to extract sentiment, emotion, memory, and personality features from interviews, and analyzed large-scale Twitter/X, Reddit, and SPARK program data on substance use, crisis dynamics, and early childhood development.'
+  - position: Part-Time Faculty
+    company_name: Department of Computer Science, Kent State University
+    date_start: 2021-01-01
+    date_end: 2024-12-31
+    summary: 'Taught undergraduate and graduate courses in Data Science, Data Mining, Big Data, and Capstone Projects.'
+  - position: Expert Consultant
+    company_name: Wuhan Shuwen Technology Co., Ltd.
     date_start: 2021-01-01
     date_end: ''
-    summary: |2-
-      Responsibilities include:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - position: Backend Software Engineer
-    company_name: X
-    company_url: ''
-    company_logo: ''
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      Responsibilities include:
-      - Migrated infrastructure to a new data center
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-
-# Skills
-# Add your own SVG icons to `assets/media/icons/`
+    summary: 'Advise on AI solutions for enterprise knowledge management and on integrating NLP and machine learning into production systems.'
+  - position: Intern, Office of Global Education
+    company_name: Kent State University
+    date_start: 2018-08-01
+    date_end: 2018-12-31
+    summary: 'Supported international student engagement and program coordination.'
+  - position: Assistant Professor (Lecturer/First-Class Lecturer)
+    company_name: Hubei University of Economics, China
+    date_start: 2000-07-01
+    date_end: 2016-12-31
 skills:
-  - name: Technical Skills
+  - name: AI & Machine Learning
     items:
-      - name: Python
-        description: ''
-        percent: 80
-        icon: code-bracket
-      - name: Data Science
-        description: ''
-        percent: 100
+      - name: LLMs, RAG
+        icon: sparkles
+      - name: PEFT (LoRA/QLoRA)
+        icon: cpu-chip
+      - name: PyTorch, Hugging Face, scikit-learn
         icon: chart-bar
-      - name: SQL
-        description: ''
-        percent: 40
-        icon: circle-stack
-  - name: Hobbies
-    color: '#eeac02'
-    color_border: '#f0bf23'
+  - name: Programming & Computing
     items:
-      - name: Hiking
-        description: ''
-        percent: 60
-        icon: person-simple-walk
-      - name: Cats
-        description: ''
-        percent: 100
-        icon: cat
-      - name: Photography
-        description: ''
-        percent: 80
-        icon: camera
-
-languages:
-  - name: English
-    percent: 100
-  - name: Chinese
-    percent: 75
-  - name: Portuguese
-    percent: 25
-
-# Awards.
-#   Add/remove as many awards below as you like.
-#   Only `title`, `awarder`, and `date` are required.
-#   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
+      - name: Python, R
+        icon: code-bracket
+      - name: CUDA, Slurm
+        icon: server-stack
+      - name: Docker
+        icon: command-line
 awards:
-  - title: Neural Networks and Deep Learning
-    url: https://www.coursera.org/learn/neural-networks-deep-learning
-    date: '2023-11-25'
-    awarder: Coursera
-    icon: coursera
-    summary: |
-      I studied the foundational concept of neural networks and deep learning. By the end, I was familiar with the significant technological trends driving the rise of deep learning; build, train, and apply fully connected deep neural networks; implement efficient (vectorized) neural networks; identify key parameters in a neural network’s architecture; and apply deep learning to your own applications.
-  - title: Blockchain Fundamentals
-    url: https://www.edx.org/professional-certificate/uc-berkeleyx-blockchain-fundamentals
-    date: '2023-07-01'
-    awarder: edX
-    icon: edx
-    summary: |
-      Learned:
-      - Synthesize your own blockchain solutions
-      - Gain an in-depth understanding of the specific mechanics of Bitcoin
-      - Understand Bitcoin’s real-life applications and learn how to attack and destroy Bitcoin, Ethereum, smart contracts and Dapps, and alternatives to Bitcoin’s Proof-of-Work consensus algorithm
-  - title: 'Object-Oriented Programming in R'
-    url: https://www.datacamp.com/courses/object-oriented-programming-with-s3-and-r6-in-r
-    certificate_url: https://www.datacamp.com
-    date: '2023-01-21'
-    awarder: datacamp
-    icon: datacamp
-    summary: |
-      Object-oriented programming (OOP) lets you specify relationships between functions and the objects that they can act on, helping you manage complexity in your code. This is an intermediate level course, providing an introduction to OOP, using the S3 and R6 systems. S3 is a great day-to-day R programming tool that simplifies some of the functions that you write. R6 is especially useful for industry-specific analyses, working with web APIs, and building GUIs.
+  - title: "NSF I-Corps National Teams Program, Fall Cohort #2: Entrepreneurial Lead"
+    date: '2026-09-01'
+    awarder: National Science Foundation
+    summary: 'Selected to conduct customer discovery and commercialization validation for an AI-driven mental health and counselor-training innovation.'
+  - title: "NSF I-Corps Program, Fall 2025 Ohio Cohort: Entrepreneurial Lead"
+    date: '2025-09-01'
+    awarder: National Science Foundation
+    summary: 'Selected for customer discovery research; completed the program.'
+  - title: Best Paper Award, AIHealth 2025
+    date: '2025-03-01'
+    awarder: International Conference on AI-Health (IARIA)
+    summary: 'For "Detecting Suicide Risk and Exploring Contributing Factors: Classification and Topic Modeling of Social Media Data."'
+  - title: University Fellowship, 2025–2026
+    date: '2025-08-01'
+    awarder: Kent State University Graduate College
+    summary: 'Awarded to advanced doctoral students in recognition of excellent scholarship and research potential.'
+  - title: Graduate Student Senate Domestic Travel Award
+    date: '2025-09-01'
+    awarder: Kent State University
+  - title: DSCI-Director's Scholarship, 2017–2018
+    date: '2017-09-01'
+    awarder: Kent State University
+  - title: First Prize, Youth Teaching Competition
+    date: '2013-01-01'
+    awarder: Hubei University of Economics
 ---
+## About
 
-## About Me
+I am a Postdoctoral Scholar in the Department of Psychology at The Pennsylvania State University, where I work with **Prof. Roger Beaty** in the Cognitive Neuroscience of Creativity Lab. My research brings together computational methods, large language models (LLMs), and psychological science to understand human cognition and behavior and to develop rigorous approaches to human-AI interaction.
 
-Jianfeng (Sally) Zhuis a Ph.D. of artificial intelligence at the Stanford AI Lab. Her research interests include distributed robotics, mobile computing and programmable matter. She leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
+My work has examined how language and digital traces can reveal psychological processes, including personality, mental health, substance use, and online behavior. My current interests include creativity assessment, narrative creativity, and the ways AI systems can support—not replace—human thinking and creative work.
