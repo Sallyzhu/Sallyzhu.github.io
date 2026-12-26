@@ -29,7 +29,9 @@ sections:
       text: |
         **Assessing creativity with LLMs.** Human ratings of creative work are slow and expensive. I develop and test ways for language models to score ideas, narratives, and drawings in closer agreement with people.
 
-        **Human–AI collaboration.** I study how people and AI generate and refine ideas together, and how personalized AI can support human thinking rather than replace it.
+        **Human–AI collaboration.** I study how people and AI generate and refine ideas together, and how AI can support human thinking rather than replace it.
+
+        **Personalized AI.** I develop language model systems that draw on user profiles, prior experiences, and real-time context, so that the questions they ask and the responses they give fit the individual.
 
         **Emotion and mental health.** My earlier work used language models to study emotion, personality, substance use, and mental health in interviews and online communities. I now bring that perspective to how people feel and respond when they work with AI.
     design:

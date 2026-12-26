@@ -28,7 +28,7 @@ interests:
   - LLM-Based Creativity Assessment
   - Human–AI Collaboration and Co-Creativity
   - Emotion in Human–AI Interaction
-  - Personalized LLMs
+  - Personalized AI
   - AI for Mental Health
 education:
   - area: Ph.D. in Computer Science
@@ -127,7 +127,7 @@ awards:
 
 I am a Postdoctoral Scholar in Psychology at Penn State, working with **Prof. Roger Beaty** in the Cognitive Neuroscience of Creativity Lab. I study **how AI can recognize human creativity, and how people and AI can create better together**.
 
-My work brings together creativity science, psychology, and large language models. One line of research asks whether LLMs can judge the originality of ideas, stories, and drawings the way people do, and how to make those judgments more accurate and trustworthy. Another looks at human–AI collaboration: when AI expands a person's thinking, when it narrows it, and what role emotion plays along the way.
+My work brings together creativity science, psychology, and large language models. One line of research asks whether LLMs can judge the originality of ideas, stories, and drawings the way people do, and how to make those judgments more accurate and trustworthy. Another looks at human–AI collaboration: when AI expands a person's thinking, when it narrows it, and what role emotion plays along the way. A third develops personalized AI that adapts to who a person is, what they have experienced, and what they need in the moment.
 
 These questions grew out of my earlier research on mental health, where I used language models to study emotion, personality, and well-being in interviews and online communities. That work still guides me: good AI should understand the person, not just the text.
 
